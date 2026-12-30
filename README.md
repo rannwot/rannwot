@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I’m Rania Ahmed 👋
 
-<!--
-**rannwot/rannwot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Software Test Engineer. I do manual testing and QA automation, with a focus on Playwright and TypeScript.
 
-Here are some ideas to get you started:
+The repos on this profile are public samples against demo apps. They show how I structure tests, page objects, and CI. They are not client projects, and they do not include client code or private credentials.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here
+
+- [playwright-qa-starter](https://github.com/rannwot/playwright-qa-starter) — Playwright + TypeScript UI checks on SauceDemo
+- [playwright-todomvc-api-starter](https://github.com/rannwot/playwright-todomvc-api-starter) — Playwright UI, API, and SQLite checks on public demo services
+
+## More samples
+
+- [selenium-python-framework](https://github.com/rannwot/selenium-python-framework) — Selenium + Python sample on SauceDemo
+- [react-openai-prompt](https://github.com/rannwot/react-openai-prompt) — small React page with a mocked generate API and Playwright UI-state checks
+
+## How to look around
+
+Each sample README has install and run steps. GitHub Actions runs the Playwright suites on push.
+
+Thanks for stopping by.
